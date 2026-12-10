@@ -1,0 +1,12 @@
+{
+  "name": "acpgram-git-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Демо-проект для ролика о git-функциях AcpGram",
+  "type": "module",
+  "main": "src/index.mjs",
+  "scripts": {
+    "start": "node src/index.mjs"
+  },
+  "license": "MIT"
+}
